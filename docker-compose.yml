@@ -1,6 +1,6 @@
 services:
   postgres:
-    image: postgres:18.7-bookworm@sha256:e742a2668255221388004f3a42b6150a2103f5054ab3a4a93ae9e4f01e551c35
+    image: postgres:18.7-bookworm@sha256:b93c5d8599e267e57dceb15cf952847498d75acbf161451eb72d7f5a863fb3fa
     environment:
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: postgres
